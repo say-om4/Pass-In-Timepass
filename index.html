@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Pass in Timepass</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <h1>Pass in Timepass</h1>
+
+  <div class="menu">
+    <a href="reaction.html">Reaction Game</a>
+    <a href="color.html">Color Hunt</a>
+    <a href="luck.html">Luck Tester</a>
+    <a href="mind.html">Mind Reader</a>
+    <a href="wheel.html">Spin Wheel</a>
+  </div>
+
+  <script>
+    document.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", function (e) {
+        e.preventDefault();
+        let href = this.getAttribute("href");
+
+        document.body.style.opacity = 0;
+
+        setTimeout(() => {
+          window.location.href = href;
+        }, 300);
+      });
+    });
+  </script>
+
+</body>
+
+</html>

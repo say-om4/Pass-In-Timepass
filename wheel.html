@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Spin Wheel</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="wheel-page">
+
+  <h2>Spin the Wheel</h2>
+
+  <!-- INPUT -->
+
+  <input id="inp" placeholder="Enter option">
+  <button onclick="add()">Add</button>
+
+  <!-- WARNING -->
+
+  <p id="warning"></p>
+
+  <!-- LIST -->
+
+  <ul id="list"></ul>
+
+  <!-- WHEEL -->
+
+  <div class="wheel-container">
+    <div id="pointer">▼</div>
+    <div id="wheel"></div>
+  </div>
+
+  <!-- BUTTONS -->
+
+  <button id="spinBtn" onclick="spin()">SPIN</button> <button onclick="resetAll()">RESET</button>
+
+  <!-- RESULT -->
+
+  <h2 id="res"></h2>
+
+  <!-- BACK -->
+
+  <a href="index.html">⬅ Back</a>
+
+  <script src="wheel.js"></script>
+
+</body>
+
+</html>
